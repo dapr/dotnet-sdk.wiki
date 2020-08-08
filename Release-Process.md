@@ -9,8 +9,9 @@
 
 After validating the build, nuget packages can be published to nuget.org.
 
-To publish nuget packages, create and push a tag for the release branch. eg.
+To publish nuget packages, create and push a tag. eg.
 ```
+$ git checkout release-0.9.0-preview01
 $ git tag v-0.9.0-preview01
 $ git push origin v-0.9.0-preview01
 ```
