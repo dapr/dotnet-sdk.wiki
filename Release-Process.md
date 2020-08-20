@@ -8,7 +8,7 @@
 
 After validating the build, nuget packages can be published to nuget.org.
 
-To publish nuget packages, create and push a tag. (**Note: The nuget package version is derived from the tags, so preview releases must have the preview tag**). eg.
+To publish nuget packages, create and push a tag. (**Note: The nuget package version is derived from the tags, so preview releases must have the preview tag**. After v1.0 release, preview tag is not needed.). eg.
 ```
 $ git checkout release-0.9.0
 $ git tag v0.9.0-preview01
